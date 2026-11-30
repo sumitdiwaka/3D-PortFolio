@@ -20,7 +20,7 @@ const Career = () => {
                 <h4>Full Stack Developer Intern</h4>
                 <h5>Thermal Engineers and Insulator Pvt. Ltd.</h5>
               </div>
-              <h3>OCT 2025 – NOV 2025</h3>
+              <h3>2026</h3>
             </div>
             <p>
               Developing the Setu AI cross-platform mobile app (Android & iOS)
@@ -38,7 +38,7 @@ const Career = () => {
                 <h4>Full Stack Developer</h4>
                 <h5>Cadera Infotech Private Limited</h5>
               </div>
-              <h3>SEPT 2025</h3>
+              <h3>SEPT 2026</h3>
             </div>
             <p>
               Developed and maintained responsive web pages and reusable UI
