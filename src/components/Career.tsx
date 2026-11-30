@@ -38,7 +38,7 @@ const Career = () => {
                 <h4>Full Stack Developer</h4>
                 <h5>Cadera Infotech Private Limited</h5>
               </div>
-              <h3>SEPT 2026</h3>
+              <h3>2026</h3>
             </div>
             <p>
               Developed and maintained responsive web pages and reusable UI
