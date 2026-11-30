@@ -112,7 +112,7 @@ const Work = () => {
               image: "/images/GolfService.png",
             },
           {
-              name: "Digital Heroes Web-to-Print Platform",
+              name: "PrintForge",
               category: "Full Stack / Web-to-Print",
               description:
                 "A full-stack web-to-print platform with a product configurator, live pricing, and an in-browser designer enforcing bleed and safe zones. Includes proof approval, CSV bulk merge, and customer and admin panels.",
