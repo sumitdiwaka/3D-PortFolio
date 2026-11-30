@@ -111,16 +111,16 @@ const Work = () => {
               webpage: "https://digital-heroes-golf.vercel.app",
               image: "/images/GolfService.png",
             },
-            {
-              name: "Task Management System",
-              category: "Full Stack / Productivity",
-              description:
-                "A productivity app with JWT authentication, real-time CRUD operations, and a dynamic dashboard featuring advanced filtering, a progress-tracking status bar, and a toggleable Calendar View.",
-              tech: "React/Vite, Node.js, Express, MongoDB, JWT, Bcrypt, TailwindCSS",
-              link: "https://github.com/sumitdiwaka/Task-Management-Primetrade",
-              webpage: "https://task-management-p-git-a754be-sumitdiwakar476-gmailcoms-projects.vercel.app",
-              image: "/images/task.png",
-            },
+          {
+  name: "Digital Heroes Web-to-Print Platform",
+  category: "Full Stack / Web-to-Print",
+  description:
+    "A full-stack web-to-print platform for stickers and labels with a product configurator, live pricing with volume discounts, and an in-browser designer that enforces bleed, trim and safe zones. Includes proof versioning with an approval gate, CSV variable-data merge, role-based customer and admin panels, and a production pipeline from quote to completed order.",
+  tech: "React, Vite, Tailwind CSS, Three.js, Node.js, Express.js, MongoDB, JWT, Zod, Nodemailer",
+  link: "https://github.com/babypushpa84369-cmd/BackendDigitalHeros",
+  webpage: "https://digital-heroes-stickers.vercel.app",
+  image: "/images/digital-heroes.png",
+},
             {
               name: "AI Music Generator",
               category: "AI / Full Stack",
